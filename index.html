@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#04050a">
+<title>Premium TV</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f4c25b'/%3E%3Cpath d='M25 19l22 13-22 13z' fill='%231c1200'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--gold:#f4c25b;--txt:#f3f5fa;--sub:#a3acc2;--faint:#687089;--line:rgba(255,255,255,.13)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background:#04050a radial-gradient(circle at 10% -10%,rgba(244,194,91,.18),transparent 55%),radial-gradient(circle at 110% 40%,rgba(123,97,255,.2),transparent 50%) fixed}
+.wrap{max-width:760px;margin:0 auto;padding:40px 20px 56px}
+header{display:flex;align-items:center;gap:14px}
+.mark{width:54px;height:54px;border-radius:15px;background:linear-gradient(135deg,#ffe3a3,#f4c25b,#d99a2b);display:grid;place-items:center;color:#1c1200;font-size:24px;box-shadow:0 0 30px rgba(244,194,91,.45)}
+h1{font-size:34px;margin:0;letter-spacing:-.5px}h1 b{color:var(--gold)}
+.lead{color:var(--sub);font-size:18px;line-height:1.5;margin:18px 0 28px}
+.card{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:22px;padding:24px;margin-bottom:18px}
+.version{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1px;color:var(--gold);border:1px solid rgba(244,194,91,.5);border-radius:999px;padding:5px 12px;margin-bottom:14px}
+h2{font-size:21px;margin:0 0 12px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:17px;border-radius:14px;padding:16px;margin-top:12px}
+.btn.main{color:#1c1200;background:linear-gradient(135deg,#ffe3a3,#f4c25b,#d99a2b);box-shadow:0 0 30px rgba(244,194,91,.3)}
+.btn.alt{color:var(--txt);background:rgba(255,255,255,.07);border:1px solid var(--line)}
+.small{color:var(--faint);font-size:13px;line-height:1.5;margin:12px 0 0}
+.small a{color:var(--sub)}
+ol{margin:0;padding-left:22px;line-height:1.7;color:var(--sub)}
+.notes{color:var(--sub);line-height:1.5;margin:0}
+footer{color:var(--faint);font-size:12.5px;text-align:center;margin-top:28px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="mark">&#9654;</div><h1>Premium <b>TV</b></h1></header>
+<p class="lead">Le lecteur IPTV pour box Android TV et Windows : chaînes en direct, guide TV, films et séries de votre abonnement.</p>
+
+<div class="card">
+<span class="version">VERSION 0.5.0</span>
+<h2>Télécharger</h2>
+<a class="btn main" href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.0/PremiumTV-0.5.0-armeabi-v7a.apk">Box Android TV (APK)</a>
+<a class="btn alt" href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.0/PremiumTV-0.5.0-Windows-x64.zip">Windows 10 / 11</a>
+<p class="small">Autres box : <a href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.0/PremiumTV-0.5.0-arm64-v8a.apk">APK 64 bits</a> · <a href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.0/PremiumTV-0.5.0-x86_64.apk">APK processeur Intel</a>. Le fichier « Box Android TV » fonctionne sur presque toutes les box.</p>
+</div>
+
+<div class="card">
+<h2>Nouveautés</h2>
+<p class="notes">Premium TV se met d&#233;sormais &#224; jour tout seul depuis la box. Aussi : zapping express, listes de cha&#238;nes personnelles, favoris r&#233;organisables, t&#233;l&#233;commande sur t&#233;l&#233;phone et recherche vocale.</p>
+</div>
+
+<div class="card">
+<h2>Installer sur une box</h2>
+<ol>
+<li>Copiez le fichier APK sur une clé USB et branchez-la sur la box.</li>
+<li>Ouvrez le gestionnaire de fichiers de la box et choisissez le fichier.</li>
+<li>Autorisez l'installation si la box le demande, puis « Installer ».</li>
+</ol>
+<p class="small">Ensuite, Premium TV se met à jour tout seul : quand une nouvelle version existe, un message s'affiche à l'ouverture de l'application.</p>
+</div>
+
+<footer>Premium TV est un lecteur multimédia : l'application ne fournit aucune chaîne ni aucun contenu.</footer>
+</div>
+</body>
+</html>
