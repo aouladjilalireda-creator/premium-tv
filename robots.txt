@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aouladjilalireda-creator.github.io/premium-tv/sitemap.xml

@@ -3,61 +3,328 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Premium TV — Le lecteur IPTV pour box Android TV et PC</title>
+<meta name="description" content="Premium TV est un lecteur IPTV rapide et élégant pour box Android TV, Google TV, Fire TV et PC Windows : direct, guide TV, replay, films et séries avec reprise, contrôle parental et mises à jour automatiques.">
+<link rel="canonical" href="https://aouladjilalireda-creator.github.io/premium-tv/">
+<link rel="alternate" hreflang="fr" href="https://aouladjilalireda-creator.github.io/premium-tv/">
+<link rel="alternate" hreflang="en" href="https://aouladjilalireda-creator.github.io/premium-tv/en/">
+<link rel="alternate" hreflang="x-default" href="https://aouladjilalireda-creator.github.io/premium-tv/">
 <meta name="theme-color" content="#04050a">
-<title>Premium TV</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f4c25b'/%3E%3Cpath d='M25 19l22 13-22 13z' fill='%231c1200'/%3E%3C/svg%3E">
-<style>
-:root{color-scheme:dark;--gold:#f4c25b;--txt:#f3f5fa;--sub:#a3acc2;--faint:#687089;--line:rgba(255,255,255,.13)}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-background:#04050a radial-gradient(circle at 10% -10%,rgba(244,194,91,.18),transparent 55%),radial-gradient(circle at 110% 40%,rgba(123,97,255,.2),transparent 50%) fixed}
-.wrap{max-width:760px;margin:0 auto;padding:40px 20px 56px}
-header{display:flex;align-items:center;gap:14px}
-.mark{width:54px;height:54px;border-radius:15px;background:linear-gradient(135deg,#ffe3a3,#f4c25b,#d99a2b);display:grid;place-items:center;color:#1c1200;font-size:24px;box-shadow:0 0 30px rgba(244,194,91,.45)}
-h1{font-size:34px;margin:0;letter-spacing:-.5px}h1 b{color:var(--gold)}
-.lead{color:var(--sub);font-size:18px;line-height:1.5;margin:18px 0 28px}
-.card{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:22px;padding:24px;margin-bottom:18px}
-.version{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1px;color:var(--gold);border:1px solid rgba(244,194,91,.5);border-radius:999px;padding:5px 12px;margin-bottom:14px}
-h2{font-size:21px;margin:0 0 12px}
-.btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:17px;border-radius:14px;padding:16px;margin-top:12px}
-.btn.main{color:#1c1200;background:linear-gradient(135deg,#ffe3a3,#f4c25b,#d99a2b);box-shadow:0 0 30px rgba(244,194,91,.3)}
-.btn.alt{color:var(--txt);background:rgba(255,255,255,.07);border:1px solid var(--line)}
-.small{color:var(--faint);font-size:13px;line-height:1.5;margin:12px 0 0}
-.small a{color:var(--sub)}
-ol{margin:0;padding-left:22px;line-height:1.7;color:var(--sub)}
-.notes{color:var(--sub);line-height:1.5;margin:0}
-footer{color:var(--faint);font-size:12.5px;text-align:center;margin-top:28px;line-height:1.6}
-</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Premium TV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Premium TV — Le lecteur IPTV pour box Android TV et PC">
+<meta property="og:description" content="Premium TV est un lecteur IPTV rapide et élégant pour box Android TV, Google TV, Fire TV et PC Windows : direct, guide TV, replay, films et séries avec reprise, contrôle parental et mises à jour automatiques.">
+<meta property="og:url" content="https://aouladjilalireda-creator.github.io/premium-tv/">
+<meta property="og:image" content="https://aouladjilalireda-creator.github.io/premium-tv/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/icon-180.png">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="preload" href="./assets/fonts/Outfit-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./assets/style.css?v=0.8.0-202612110037">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="wrap">
-<header><div class="mark">&#9654;</div><h1>Premium <b>TV</b></h1></header>
-<p class="lead">Le lecteur IPTV pour box Android TV et Windows : chaînes en direct, guide TV, films et séries de votre abonnement.</p>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><img src="./assets/logo.svg" alt="" width="34" height="34"><span>Premium <b>TV</b></span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#menu"/></svg>Menu</button>
+    <nav id="menu" class="nav" aria-label="Menu">
+      <a href="./fonctionnalites/">Fonctionnalités</a>
+      <a href="./installation/">Installation</a>
+      <a href="./nouveautes/">Nouveautés</a>
+      <a href="./aide/">Aide</a>
+      <a href="./contact/">Contact</a>
+      <a class="lang" href="./en/" hreflang="en" lang="en" title="English"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#globe"/></svg>EN</a>
+      <a class="btn" href="./telecharger/">Télécharger</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><span class="dot"></span>Version 0.8.0 · mises à jour automatiques</p>
+      <h1>Votre télévision, <span class="gold">sublimée.</span></h1>
+      <p class="lead">Premium TV est le lecteur IPTV pensé pour la télécommande. Vos chaînes en direct, le guide TV, le replay, vos films et vos séries, dans une interface rapide et élégante.</p>
+      <div class="cta">
+        <a class="btn btn-gold btn-lg" href="./telecharger/"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#download"/></svg>Télécharger</a>
+        <a class="btn btn-ghost btn-lg" href="./installation/">Comment l'installer</a>
+      </div>
+      <ul class="chips">
+        <li><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#box"/></svg>Box Android TV</li>
+        <li><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#tv"/></svg>Google TV</li>
+        <li><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#stick"/></svg>Fire TV</li>
+        <li><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#pc"/></svg>Windows 10 et 11</li>
+      </ul>
+    </div>
+    <div><div class="device" aria-hidden="true">
+  <div class="tv-frame"><div class="screen"><div class="ui ui-home">
+    <div class="ui-rail"><i class="logo"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="ui-main">
+      <div class="ui-feature"><span class="ui-live">EN DIRECT</span><strong>Le grand concert</strong><small>Musique · 20:30 – 22:00</small><div class="ui-bar"><span style="width:62%"></span></div></div>
+      <p class="ui-title">Reprendre la lecture</p>
+      <div class="ui-row">
+        <div class="ui-card art1 focus">Les Voyageurs · É3<div class="ui-bar"><span style="width:45%"></span></div></div>
+        <div class="ui-card art2">Océans<div class="ui-bar"><span style="width:70%"></span></div></div>
+        <div class="ui-card art3">Nuit étoilée<div class="ui-bar"><span style="width:22%"></span></div></div>
+        <div class="ui-card art4">Le Chef<div class="ui-bar"><span style="width:84%"></span></div></div>
+      </div>
+      <p class="ui-title">Chaînes favorites</p>
+      <div class="ui-row">
+        <div class="ui-chan"><div><b>1</b><span>Info</span></div></div>
+        <div class="ui-chan"><div><b>2</b><span>Nature</span></div></div>
+        <div class="ui-chan"><div><b>3</b><span>Cinéma</span></div></div>
+        <div class="ui-chan"><div><b>4</b><span>Jeunesse</span></div></div>
+        <div class="ui-chan"><div><b>5</b><span>Musique</span></div></div>
+        <div class="ui-chan"><div><b>6</b><span>Docs</span></div></div>
+        <div class="ui-chan"><div><b>7</b><span>Cuisine</span></div></div>
+      </div>
+    </div>
+  </div></div></div>
+  <div class="tv-stand"></div>
+  <div class="float-phone"><div class="phone"><div class="phone-screen">
+  <p class="ph-title"><i></i>Télécommande</p>
+  <div class="dpad"><b class="u"></b><b class="r"></b><b class="d"></b><b class="l"></b><span class="ok">OK</span></div>
+  <div class="ph-keys"><span>Retour</span><span>Accueil</span><span>Menu</span></div>
+  <div class="ph-input">Écrire une recherche…</div>
+</div></div></div>
+</div></div>
+  </div>
+</section>
 
-<div class="card">
-<span class="version">VERSION 0.5.1</span>
-<h2>Télécharger</h2>
-<a class="btn main" href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.1/PremiumTV-0.5.1-armeabi-v7a.apk">Box Android TV (APK)</a>
-<a class="btn alt" href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.1/PremiumTV-0.5.1-Windows-x64.zip">Windows 10 / 11</a>
-<p class="small">Autres box : <a href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.1/PremiumTV-0.5.1-arm64-v8a.apk">APK 64 bits</a> · <a href="https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.5.1/PremiumTV-0.5.1-x86_64.apk">APK processeur Intel</a>. Le fichier « Box Android TV » fonctionne sur presque toutes les box.</p>
+<div class="trust">
+  <span><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#check"/></svg>Sans publicité</span>
+  <span><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#check"/></svg>Aucun compte à créer</span>
+  <span><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#check"/></svg>Vos identifiants restent sur votre appareil</span>
+  <span><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#check"/></svg>En français et en anglais</span>
 </div>
 
-<div class="card">
-<h2>Nouveautés</h2>
-<p class="notes">Test de la mise &#224; jour automatique : rien ne change dans l&#39;application, vos playlists et r&#233;glages sont conserv&#233;s.</p>
-</div>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="kicker">Tout ce qu'il faut</p>
+      <h2>Toute votre télé, au même endroit</h2>
+      <p>Ajoutez l'abonnement IPTV de votre fournisseur : Premium TV range tout et le rend agréable à regarder.</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card feat"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#zap"/></svg></div><h3>Zapping express</h3><p>La bannière suit chaque appui instantanément ; la chaîne se charge quand vous vous arrêtez.</p></div>
+      <div class="card feat cy"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#guide"/></svg></div><h3>Guide TV et rappels</h3><p>Le programme de vos chaînes, et un rappel avant le début de vos émissions.</p></div>
+      <div class="card feat vi"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#replay"/></svg></div><h3>Replay</h3><p>Revoyez un programme déjà passé, sur les chaînes où votre fournisseur le propose.</p></div>
+      <div class="card feat"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#film"/></svg></div><h3>Films et séries</h3><p>Reprise là où vous vous étiez arrêté, épisode suivant automatique, bandes-annonces.</p></div>
+      <div class="card feat cy"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#multi"/></svg></div><h3>Multi-écran</h3><p>Jusqu'à quatre chaînes à l'écran en même temps, selon votre abonnement.</p></div>
+      <div class="card feat vi"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#phone"/></svg></div><h3>Télécommande sur téléphone</h3><p>Votre téléphone pilote Premium TV et sert de clavier, sur le même Wi-Fi.</p></div>
+      <div class="card feat"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#shield"/></svg></div><h3>Profils et contrôle parental</h3><p>Un profil enfant sans contenus adultes et des catégories verrouillées par code PIN.</p></div>
+      <div class="card feat cy"><div class="ibox"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#update"/></svg></div><h3>Toujours à jour</h3><p>Une nouvelle version ? Un message, un bouton, et c'est installé.</p></div>
+    </div>
+    <p class="center" style="margin-top:28px"><a class="btn btn-ghost" href="./fonctionnalites/">Toutes les fonctionnalités</a></p>
+  </div>
+</section>
 
-<div class="card">
-<h2>Installer sur une box</h2>
-<ol>
-<li>Copiez le fichier APK sur une clé USB et branchez-la sur la box.</li>
-<li>Ouvrez le gestionnaire de fichiers de la box et choisissez le fichier.</li>
-<li>Autorisez l'installation si la box le demande, puis « Installer ».</li>
-</ol>
-<p class="small">Ensuite, Premium TV se met à jour tout seul : quand une nouvelle version existe, un message s'affiche à l'ouverture de l'application.</p>
-</div>
+<section class="section" style="padding-top:16px">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Pensé pour la télécommande</p>
+        <h2>Zappez aussi vite qu'avant</h2>
+        <p class="lead">Haut, bas : la bannière affiche aussitôt la chaîne et son programme. L'image se charge quand vous vous arrêtez.</p>
+        <ul class="ticks">
+          <li><span><strong>OK</strong> pour regarder tout de suite, <strong>Retour</strong> pour rester sur la chaîne.</span></li>
+          <li><span>Tapez un numéro avec la télécommande pour aller droit à une chaîne.</span></li>
+          <li><span>La dernière chaîne regardée revient en un appui.</span></li>
+          <li><span>Mettez le direct en pause et reprenez là où vous étiez.</span></li>
+        </ul>
+      </div>
+      <div class="split-visual"><div class="device" aria-hidden="true">
+  <div class="tv-frame"><div class="screen"><div class="ui ui-player">
+    <div class="scene"></div>
+    <div class="zap-ghost" style="bottom:44%"><b>11</b>Info · Le journal du soir</div>
+    <div class="zap">
+      <div class="zap-num">12</div>
+      <div class="zap-info">
+        <p class="zap-ch">Découverte <span class="ui-live">EN DIRECT</span></p>
+        <p class="zap-now">Les secrets des océans<span>20:45 – 21:40</span></p>
+        <div class="ui-bar"><span style="width:38%"></span></div>
+        <p class="zap-next">À suivre · 21:40 Le journal de la nuit</p>
+      </div>
+      <div class="zap-keys"><span><b>OK</b>Regarder</span><span><b>↩</b>Annuler</span></div>
+    </div>
+  </div></div></div>
+  <div class="tv-stand"></div>
+</div></div>
+    </div>
 
-<footer>Premium TV est un lecteur multimédia : l'application ne fournit aucune chaîne ni aucun contenu.</footer>
-</div>
+    <div class="split rev">
+      <div>
+        <p class="kicker">Guide TV</p>
+        <h2>Ce soir, en un coup d'œil</h2>
+        <p class="lead">Le guide montre ce qui passe maintenant et ensuite sur toutes vos chaînes.</p>
+        <ul class="ticks">
+          <li><span>Un rappel vous prévient avant le début d'une émission.</span></li>
+          <li><span>Le replay vous permet de revoir un programme déjà passé, si votre fournisseur le propose.</span></li>
+          <li><span>Avec un compte Xtream Codes, le guide se charge tout seul.</span></li>
+        </ul>
+      </div>
+      <div class="split-visual"><div class="device" aria-hidden="true">
+  <div class="tv-frame"><div class="screen"><div class="ui ui-epg">
+    <div class="epg-top">Guide TV <small>Aujourd'hui · 20:52</small></div>
+    <div class="epg-head"><span></span><div class="epg-times"><span>20:00</span><span>20:30</span><span>21:00</span><span>21:30</span></div></div>
+    <div class="epg-grid">
+      <div class="epg-row"><span class="epg-ch">1</span><div class="epg-progs"><i style="--w:40%"><b>Le journal</b>20:00</i><i class="now" style="--w:60%"><b>Le débat du soir</b>20:50</i></div></div>
+      <div class="epg-row"><span class="epg-ch">2</span><div class="epg-progs"><i class="now focus" style="--w:64%"><b>Planète bleue</b>20:15</i><i style="--w:36%"><b>Grands espaces</b>21:40</i></div></div>
+      <div class="epg-row"><span class="epg-ch">3</span><div class="epg-progs"><i class="now" style="--w:100%"><b>Film : L'Horizon</b>20:00 – 22:05</i></div></div>
+      <div class="epg-row"><span class="epg-ch">4</span><div class="epg-progs"><i style="--w:30%"><b>Dessins animés</b>20:00</i><i class="now" style="--w:70%"><b>Les petits explorateurs</b>20:35</i></div></div>
+      <div class="epg-row"><span class="epg-ch">5</span><div class="epg-progs"><i class="now" style="--w:50%"><b>Top musique</b>20:30</i><i style="--w:50%"><b>Session acoustique</b>21:15</i></div></div>
+      <span class="epg-now"></span>
+    </div>
+  </div></div></div>
+  <div class="tv-stand"></div>
+</div></div>
+    </div>
+
+    <div class="split">
+      <div>
+        <p class="kicker">Télécommande sur téléphone</p>
+        <h2>Fini de taper avec les flèches</h2>
+        <p class="lead">Scannez le QR code affiché sur la télé : votre téléphone devient une télécommande avec clavier.</p>
+        <ul class="ticks">
+          <li><span>Flèches, OK, Retour, Accueil et volume, depuis le téléphone.</span></li>
+          <li><span>Écrivez vos recherches avec le clavier du téléphone, ou dictez-les.</span></li>
+          <li><span>Ajoutez votre abonnement depuis le téléphone, sans rien taper sur la télé.</span></li>
+          <li><span>Tout se passe chez vous, sur votre Wi-Fi.</span></li>
+        </ul>
+      </div>
+      <div class="split-visual"><div class="phone"><div class="phone-screen">
+  <p class="ph-title"><i></i>Télécommande</p>
+  <div class="dpad"><b class="u"></b><b class="r"></b><b class="d"></b><b class="l"></b><span class="ok">OK</span></div>
+  <div class="ph-keys"><span>Retour</span><span>Accueil</span><span>Menu</span></div>
+  <div class="ph-input">Écrire une recherche…</div>
+</div></div></div>
+    </div>
+
+    <div class="split rev">
+      <div>
+        <p class="kicker">Mises à jour automatiques</p>
+        <h2>Toujours la dernière version</h2>
+        <p class="lead">Quand une nouvelle version sort, Premium TV vous la propose à l'ouverture. Un bouton, une barre de progression, et c'est installé.</p>
+        <ul class="ticks">
+          <li><span>Vos playlists, favoris et réglages sont conservés.</span></li>
+          <li><span>Pas besoin de clé USB ni de réinstallation.</span></li>
+          <li><span>Chaque version est signée avec la clé officielle Premium TV.</span></li>
+        </ul>
+      </div>
+      <div class="split-visual"><div class="device" aria-hidden="true">
+  <div class="tv-frame"><div class="screen"><div class="ui ui-update">
+    <div class="dialog">
+      <div class="dialog-ico"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14"/></svg></div>
+      <p class="dialog-title">Mise à jour disponible</p>
+      <p class="dialog-sub">Premium TV 0.8.0 — Vos playlists et réglages sont conservés.</p>
+      <div class="ui-bar"><span></span></div>
+      <p class="dialog-pct">Téléchargement…</p>
+      <div class="dialog-btns"><span>Plus tard</span><span class="go">Mettre à jour</span></div>
+    </div>
+  </div></div></div>
+  <div class="tv-stand"></div>
+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="kicker">En trois étapes</p>
+      <h2>Prêt en quelques minutes</h2>
+    </div>
+    <div class="steps">
+      <div class="card step"><h3>Installez Premium TV</h3><p>Sur une box, avec une clé USB ou l'application Downloader. Sur PC, téléchargez et lancez.</p></div>
+      <div class="card step"><h3>Ajoutez votre abonnement</h3><p>Identifiants Xtream Codes ou lien M3U de votre fournisseur, avec la télécommande ou depuis votre téléphone.</p></div>
+      <div class="card step"><h3>Regardez</h3><p>Direct, guide, replay, films et séries. Les mises à jour arrivent toutes seules.</p></div>
+    </div>
+    <div class="note warn center" style="max-width:800px;margin:26px auto 0"><p><strong>Premium TV ne fournit aucune chaîne.</strong> Il vous faut un abonnement IPTV auprès d'un fournisseur de votre choix, qui détient les droits des contenus qu'il diffuse.</p></div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="kicker">Multi-écran</p>
+        <h2>Plusieurs chaînes à la fois</h2>
+        <p class="lead">Affichez jusqu'à quatre chaînes côte à côte et choisissez celle que vous écoutez.</p>
+        <p class="small">Le nombre de chaînes simultanées dépend des connexions autorisées par votre abonnement.</p>
+      </div>
+      <div class="split-visual"><div class="device" aria-hidden="true">
+  <div class="tv-frame"><div class="screen"><div class="ui ui-multi">
+    <div class="art2 focus"><span>2 · Nature</span><i class="vol"></i></div>
+    <div class="art5"><span>1 · Info</span></div>
+    <div class="art3"><span>3 · Cinéma</span></div>
+    <div class="art4"><span>5 · Musique</span></div>
+  </div></div></div>
+  <div class="tv-stand"></div>
+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center"><p class="kicker">Questions fréquentes</p><h2>Vous vous demandez…</h2></div>
+    <div class="faq" style="max-width:860px;margin:0 auto">
+      <details><summary>Premium TV fournit-il des chaînes ?</summary><div class="a"><p>Non. Premium TV est un lecteur, comme un lecteur DVD vendu sans disque. Il lit les playlists que vous ajoutez, fournies par le fournisseur de votre choix.</p></div></details>
+      <details><summary>Sur quels appareils fonctionne-t-il ?</summary><div class="a"><p>Les box Android TV et Google TV (Android 7 ou plus récent), les Fire TV sous Fire OS et les PC Windows 10 et 11. Les clés Fire TV récentes sous Vega OS n'acceptent pas les applications externes.</p></div></details>
+      <details><summary>Faut-il tout réinstaller à chaque nouvelle version ?</summary><div class="a"><p>Non. Premium TV vous propose la nouvelle version à l'ouverture et l'installe en un clic. Vos réglages sont conservés.</p></div></details>
+    </div>
+    <p class="center" style="margin-top:24px"><a href="./aide/">Toutes les questions</a></p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="band">
+      <div><h2>Prêt à essayer ?</h2><p>Téléchargez Premium TV pour votre box ou votre PC. L'installation prend deux minutes.</p></div>
+      <a class="btn btn-gold btn-lg" href="./telecharger/"><svg class="ico" aria-hidden="true"><use href="./assets/icons.svg#download"/></svg>Télécharger</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="./"><img src="./assets/logo.svg" alt="" width="34" height="34"><span>Premium <b>TV</b></span></a>
+      <p>Votre télévision, sublimée. Le lecteur IPTV pour box Android TV, Google TV, Fire TV et PC Windows.</p>
+    </div>
+    <div>
+      <h3>Application</h3>
+      <a href="./telecharger/">Télécharger</a>
+      <a href="./fonctionnalites/">Fonctionnalités</a>
+      <a href="./nouveautes/">Nouveautés</a>
+    </div>
+    <div>
+      <h3>Aide</h3>
+      <a href="./installation/">Installation</a>
+      <a href="./aide/">Questions fréquentes</a>
+      <a href="./contact/">Contact</a>
+    </div>
+    <div>
+      <h3>Informations légales</h3>
+      <a href="./conditions/">Conditions d'utilisation</a>
+      <a href="./confidentialite/">Confidentialité</a>
+      <a href="./droits-d-auteur/">Droits d'auteur (DMCA)</a>
+      <a href="./mentions-legales/">Mentions légales</a>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p><strong>Premium TV ne fournit aucun contenu.</strong> L'application est un lecteur : elle lit uniquement les playlists que vous ajoutez vous-même, auprès du fournisseur de votre choix. Premium TV ne vend, n'héberge et ne recommande aucune chaîne, aucun film ni aucun abonnement, et n'est affilié à aucun fournisseur.</p>
+    <p>Images d'illustration : les chaînes et les programmes montrés sont fictifs. Android, Google TV, Fire TV et Windows sont des marques de leurs propriétaires respectifs.</p>
+    <p>© 2026 Premium TV</p>
+  </div>
+</footer>
+<script src="./assets/site.js?v=0.8.0-202612110037" defer></script>
 </body>
 </html>
