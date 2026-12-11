@@ -1,19 +1,19 @@
 {
-    "version":  "0.8.0",
-    "build":  10,
+    "version":  "0.8.1",
+    "build":  11,
     "minBuild":  0,
-    "notes":  "Télécommande : toute l\u0027application se pilote aux flèches, OK, Retour et Exit ; le menu de gauche s\u0027ouvre avec la flèche gauche et la sélection est toujours bien visible.\nChaînes plus fluides sur Android : l\u0027image est affichée directement par la puce vidéo de la box.\nTéléchargements : films et séries à regarder sans Internet.\nReplay sur 7 jours, sauvegarde vers une nouvelle box, diagnostic, langues audio et sous-titres.",
-    "notes_en":  "Remote control: the whole app works with the arrows, OK, Back and Exit; the side menu opens with the left arrow and the selection is always clearly visible.\nSmoother channels on Android: the picture is shown directly by the box\u0027s video chip.\nDownloads: movies and series to watch without Internet.\n7-day replay, backup to a new box, diagnostic, audio and subtitle languages.",
+    "notes":  "Chaînes fluides : le décodage matériel est activé avec l\u0027affichage direct par la puce vidéo de la box.\nSi une box ne peut pas afficher l\u0027image ainsi, Premium TV choisit tout seul un autre mode.\nUn peu de vidéo est gardée d\u0027avance au lancement d\u0027une chaîne : plus de petites saccades.",
+    "notes_en":  "Smooth channels: hardware decoding is on, with the picture shown directly by the box\u0027s video chip.\nIf a box cannot show the picture that way, Premium TV picks another mode by itself.\nA little video is stored ahead when a channel starts: no more small stutters.",
     "android":  {
-                    "armeabi-v7a":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.0/PremiumTV-0.8.0-armeabi-v7a.apk",
-                    "arm64-v8a":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.0/PremiumTV-0.8.0-arm64-v8a.apk",
-                    "x86_64":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.0/PremiumTV-0.8.0-x86_64.apk"
+                    "armeabi-v7a":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.1/PremiumTV-0.8.1-armeabi-v7a.apk",
+                    "arm64-v8a":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.1/PremiumTV-0.8.1-arm64-v8a.apk",
+                    "x86_64":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.1/PremiumTV-0.8.1-x86_64.apk"
                 },
-    "windows":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.0/PremiumTV-0.8.0-Windows-x64.zip",
+    "windows":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.8.1/PremiumTV-0.8.1-Windows-x64.zip",
     "sha256":  {
-                   "armeabi-v7a":  "fe00121b14dd1d115a5358c2685beff732af77a2e95a6d81025691d8b795c59d",
-                   "arm64-v8a":  "10eed1411463beca9163c12da57f8d2a637447413a97b9e7a8148c404d498b0a",
-                   "x86_64":  "697751dc8f2255d8d744d9f73cb0496ee9eb1492dbf9b24d8b4226fe0f9cceb2",
-                   "windows":  "75a01e299dcdae5149692634bcd7812964d2c2ea01b8e0d46e7ffaee2f0fc131"
+                   "armeabi-v7a":  "f663a173cd7c8954e3c782119c6f81eccdf3145f8fd561bd353719993ff0ea06",
+                   "arm64-v8a":  "6d682f89dad0a0aee0b1b1b54f4e720d686bb2999bb4c07570c43b4368ec4fb2",
+                   "x86_64":  "4f4cb187f87bb2bdf0ddc5c7163e96da2adecbf70dd4f3eacb237b42c197e7e9",
+                   "windows":  "21dc626539eb60b252a04148070ada93ca0f4db01d6df9e627b8307a496b4169"
                }
 }
