@@ -2,18 +2,20 @@
     "version":  "0.9.1",
     "build":  13,
     "minBuild":  0,
-    "notes":  "Chaînes plus rapides : un seul appui ouvre la chaîne tout de suite.\nCoupure Internet : la chaîne ou le film reprend tout seul quand la connexion revient.\nNouveau design, sobre et pensé pour la télécommande.\nFilms : gauche et droite avancent ou reculent dans le film.\nApplication allégée pour les petites box de 2 Go.",
-    "notes_en":  "Faster channels: a single press opens the channel at once.\nInternet cut: the channel or film starts again by itself when the connection is back.\nNew, plain design made for the remote.\nMovies: Left and Right move through the film.\nLighter app for small 2 GB boxes.",
+    "notes":  "Chaînes plus rapides : un seul appui ouvre la chaîne tout de suite.\nCoupure Internet : la chaîne ou le film reprend tout seul quand la connexion revient.\nFilms : gauche et droite avancent ou reculent dans le film.\nSur les box : nouveau design pensé pour la télécommande, et application allégée pour les modèles de 2 Go.",
+    "notes_en":  "Faster channels: a single press opens the channel at once.\nInternet cut: the channel or film starts again by itself when the connection is back.\nMovies: Left and Right move through the film.\nOn TV boxes: new design made for the remote, and a lighter app for 2 GB models.",
     "android":  {
                     "armeabi-v7a":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.9.1/PremiumTV-0.9.1-armeabi-v7a.apk",
                     "arm64-v8a":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.9.1/PremiumTV-0.9.1-arm64-v8a.apk",
                     "x86_64":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.9.1/PremiumTV-0.9.1-x86_64.apk"
                 },
-    "windows":  null,
-    "macos":  null,
+    "windows":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.9.1/PremiumTV-0.9.1-Windows-x64.zip",
+    "macos":  "https://github.com/aouladjilalireda-creator/premium-tv/releases/download/v0.9.1/PremiumTV-0.9.1-Mac.zip",
     "sha256":  {
                    "armeabi-v7a":  "d12c228449a9ad69beaaa8c287feba8ed33750651ad3bdb37d80ee5d68fd3afa",
                    "arm64-v8a":  "0943a76c9df00bb56020390a07c2db5d64c365c24be1bb9112b6fcbc2fd07012",
-                   "x86_64":  "f2ec7ee9921a97387d157d37769062ca45f226791c70d7ace11dff2b400b68e8"
+                   "x86_64":  "f2ec7ee9921a97387d157d37769062ca45f226791c70d7ace11dff2b400b68e8",
+                   "windows":  "84d24948b6b8fd00cd70665643714aa9787e4d5bfaba22421d4e42e44e0752d3",
+                   "macos":  "4b9e64fe0fb4a59be0e0ee010936e347ef7d9b37162e30e108bcfd0e938f86d0"
                }
 }
